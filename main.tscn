@@ -1,3 +1,9 @@
 [gd_scene format=3 uid="uid://dv2dpshw8leg6"]
 
 [node name="World" type="Node3D" unique_id=1952370141]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=867804403]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 10, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=960715575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
